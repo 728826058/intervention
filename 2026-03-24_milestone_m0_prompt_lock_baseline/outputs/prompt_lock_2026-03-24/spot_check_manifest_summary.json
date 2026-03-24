@@ -1,0 +1,22 @@
+{
+  "sample_count": 200,
+  "per_bucket_count": {
+    "en": {
+      "knowledge_reasoning": 15,
+      "relationship_extraction": 15,
+      "text_detection": 15,
+      "element_parsing": 15,
+      "visual_text_understanding": 15,
+      "mathematical_calculation": 15,
+      "text_recognition": 15,
+      "text_spotting": 15
+    },
+    "cn": {
+      "relationship_extraction": 16,
+      "visual_text_understanding": 16,
+      "element_parsing": 16,
+      "text_recognition": 16,
+      "knowledge_reasoning": 16
+    }
+  }
+}

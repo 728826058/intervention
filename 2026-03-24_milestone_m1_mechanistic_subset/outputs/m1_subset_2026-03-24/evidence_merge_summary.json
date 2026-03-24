@@ -1,0 +1,47 @@
+{
+  "sample_count": 1000,
+  "subset_split_counts": {
+    "core": 800,
+    "control": 200
+  },
+  "per_task_type_counts": {
+    "VQA with position en": 30,
+    "chart parsing en": 100,
+    "document parsing cn": 70,
+    "document parsing en": 100,
+    "formula recognition cn": 30,
+    "formula recognition en": 50,
+    "full-page OCR cn": 50,
+    "full-page OCR en": 50,
+    "math QA en": 70,
+    "table parsing cn": 70,
+    "table parsing en": 100,
+    "text grounding en": 30,
+    "text spotting en": 50,
+    "APP agent en": 20,
+    "fine-grained text recognition en": 20,
+    "key information extraction cn": 30,
+    "key information extraction en": 40,
+    "reasoning VQA cn": 20,
+    "reasoning VQA en": 40,
+    "text recognition en": 30
+  },
+  "evidence_coverage_rate": 1.0,
+  "confidence_counts": {
+    "high": 960,
+    "medium": 39,
+    "low": 1
+  },
+  "confidence_ratios": {
+    "high": 0.96,
+    "medium": 0.039,
+    "low": 0.001
+  },
+  "low_confidence_pool_size": 1,
+  "review_reason_counts": {
+    "missing_boxes": 39,
+    "short_oracle": 18,
+    "route_conflict": 1
+  },
+  "needs_human_review_count": 57
+}

@@ -1,0 +1,9 @@
+{
+  "prompt_suffix": "\n\nOnly provide the final answer that best matches the benchmark's required format. Do not add any explanation.",
+  "prompt_suffix_sha256": "b8472b4bfcff9b009aca33160df42e5d5f4b6289a7034e6b1bb3eb4b4b82204f",
+  "infer_script_path": "/home/sunlx24/dir_dev/hull/dev/MultimodalOCR/OCRBench_v2/infer_qwen3/run_qwen3_infer.py",
+  "infer_script_sha256": "b01c7458ee1987f7189c8499b9938fb78e4a50dd86595a70c296af2593c9752c",
+  "model_path": "/home/sunlx24/dir_dev/lvlm_checkpoint/Qwen/Qwen3-VL-8B-Instruct",
+  "dataset_path": "/home/sunlx24/dir_dev/huggingface_cache/hub/datasets--ling99--OCRBench_v2/snapshots/c7e7cdf23bdb6774661e9b0caf0d9935a42feb8b",
+  "output_path": "OCRBench_v2/pred_folder/qwen3_vl_8b_instruct.json"
+}

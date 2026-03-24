@@ -1,0 +1,12 @@
+{
+  "sample_id": 8600,
+  "task_type": "text recognition en",
+  "question": "what is the number in the image?",
+  "gold_answers": [
+    "1,000",
+    "1000"
+  ],
+  "route": "compatibility",
+  "prediction": "1000",
+  "base_url": "http://127.0.0.1:8000/v1"
+}

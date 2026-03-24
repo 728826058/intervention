@@ -1,0 +1,278 @@
+{
+  "sample_count": 10000,
+  "scoring_field": "score",
+  "overall": {
+    "en": 0.6464590139033638,
+    "cn": 0.6005058951094219
+  },
+  "per_bucket": {
+    "en": {
+      "knowledge_reasoning": {
+        "average_score": 0.6206657681475307,
+        "count": 1400
+      },
+      "relationship_extraction": {
+        "average_score": 0.9142734384264269,
+        "count": 700
+      },
+      "text_detection": {
+        "average_score": 0.6093370242553555,
+        "count": 500
+      },
+      "element_parsing": {
+        "average_score": 0.44219964176351534,
+        "count": 1600
+      },
+      "visual_text_understanding": {
+        "average_score": 0.8233344010646703,
+        "count": 1300
+      },
+      "mathematical_calculation": {
+        "average_score": 0.4111857026553308,
+        "count": 500
+      },
+      "text_recognition": {
+        "average_score": 0.7345255825678766,
+        "count": 1200
+      },
+      "text_spotting": {
+        "average_score": 0.6161505523462045,
+        "count": 200
+      }
+    },
+    "cn": {
+      "relationship_extraction": {
+        "average_score": 0.702222949730071,
+        "count": 600
+      },
+      "visual_text_understanding": {
+        "average_score": 0.5743333333333333,
+        "count": 200
+      },
+      "element_parsing": {
+        "average_score": 0.3676634536494022,
+        "count": 800
+      },
+      "text_recognition": {
+        "average_score": 0.8063128595606895,
+        "count": 200
+      },
+      "knowledge_reasoning": {
+        "average_score": 0.5519968792736133,
+        "count": 800
+      }
+    }
+  },
+  "per_type": [
+    {
+      "type": "formula recognition cn",
+      "language": "cn",
+      "bucket": "element_parsing",
+      "average_score": 0.035,
+      "count": 200
+    },
+    {
+      "type": "formula recognition en",
+      "language": "en",
+      "bucket": "element_parsing",
+      "average_score": 0.13,
+      "count": 400
+    },
+    {
+      "type": "math QA en",
+      "language": "en",
+      "bucket": "mathematical_calculation",
+      "average_score": 0.3433333333333333,
+      "count": 300
+    },
+    {
+      "type": "document parsing cn",
+      "language": "cn",
+      "bucket": "element_parsing",
+      "average_score": 0.42412664548076917,
+      "count": 300
+    },
+    {
+      "type": "document parsing en",
+      "language": "en",
+      "bucket": "element_parsing",
+      "average_score": 0.4334080496609426,
+      "count": 400
+    },
+    {
+      "type": "text translation cn",
+      "language": "cn",
+      "bucket": "knowledge_reasoning",
+      "average_score": 0.44149375854722656,
+      "count": 400
+    },
+    {
+      "type": "chart parsing en",
+      "language": "en",
+      "bucket": "element_parsing",
+      "average_score": 0.4682594738006951,
+      "count": 400
+    },
+    {
+      "type": "reasoning VQA en",
+      "language": "en",
+      "bucket": "knowledge_reasoning",
+      "average_score": 0.4970342977837754,
+      "count": 600
+    },
+    {
+      "type": "text counting en",
+      "language": "en",
+      "bucket": "mathematical_calculation",
+      "average_score": 0.5129642566383269,
+      "count": 200
+    },
+    {
+      "type": "text grounding en",
+      "language": "en",
+      "bucket": "text_detection",
+      "average_score": 0.5177144709640964,
+      "count": 200
+    },
+    {
+      "type": "fine-grained text recognition en",
+      "language": "en",
+      "bucket": "text_recognition",
+      "average_score": 0.5299846083983974,
+      "count": 200
+    },
+    {
+      "type": "table parsing cn",
+      "language": "cn",
+      "bucket": "element_parsing",
+      "average_score": 0.5329758975843035,
+      "count": 300
+    },
+    {
+      "type": "cognition VQA cn",
+      "language": "cn",
+      "bucket": "visual_text_understanding",
+      "average_score": 0.5743333333333333,
+      "count": 200
+    },
+    {
+      "type": "text spotting en",
+      "language": "en",
+      "bucket": "text_spotting",
+      "average_score": 0.6161505523462045,
+      "count": 200
+    },
+    {
+      "type": "ASCII art classification en",
+      "language": "en",
+      "bucket": "knowledge_reasoning",
+      "average_score": 0.63,
+      "count": 200
+    },
+    {
+      "type": "document classification en",
+      "language": "en",
+      "bucket": "visual_text_understanding",
+      "average_score": 0.63,
+      "count": 200
+    },
+    {
+      "type": "science QA en",
+      "language": "en",
+      "bucket": "knowledge_reasoning",
+      "average_score": 0.6365116279069768,
+      "count": 300
+    },
+    {
+      "type": "reasoning VQA cn",
+      "language": "cn",
+      "bucket": "knowledge_reasoning",
+      "average_score": 0.6625,
+      "count": 400
+    },
+    {
+      "type": "VQA with position en",
+      "language": "en",
+      "bucket": "text_detection",
+      "average_score": 0.6704187264495284,
+      "count": 300
+    },
+    {
+      "type": "key information extraction cn",
+      "language": "cn",
+      "bucket": "relationship_extraction",
+      "average_score": 0.6965332290809727,
+      "count": 400
+    },
+    {
+      "type": "handwritten answer extraction cn",
+      "language": "cn",
+      "bucket": "relationship_extraction",
+      "average_score": 0.7136023910282675,
+      "count": 200
+    },
+    {
+      "type": "table parsing en",
+      "language": "en",
+      "bucket": "element_parsing",
+      "average_score": 0.7371310435924235,
+      "count": 400
+    },
+    {
+      "type": "text recognition en",
+      "language": "en",
+      "bucket": "text_recognition",
+      "average_score": 0.758465909090909,
+      "count": 800
+    },
+    {
+      "type": "full-page OCR cn",
+      "language": "cn",
+      "bucket": "text_recognition",
+      "average_score": 0.8063128595606895,
+      "count": 200
+    },
+    {
+      "type": "cognition VQA en",
+      "language": "en",
+      "bucket": "visual_text_understanding",
+      "average_score": 0.839194443396756,
+      "count": 800
+    },
+    {
+      "type": "full-page OCR en",
+      "language": "en",
+      "bucket": "text_recognition",
+      "average_score": 0.8433052506452262,
+      "count": 200
+    },
+    {
+      "type": "APP agent en",
+      "language": "en",
+      "bucket": "knowledge_reasoning",
+      "average_score": 0.8458600278806161,
+      "count": 300
+    },
+    {
+      "type": "key information extraction en",
+      "language": "en",
+      "bucket": "relationship_extraction",
+      "average_score": 0.8769556830016388,
+      "count": 400
+    },
+    {
+      "type": "diagram QA en",
+      "language": "en",
+      "bucket": "visual_text_understanding",
+      "average_score": 0.9099305555555556,
+      "count": 300
+    },
+    {
+      "type": "key information mapping en",
+      "language": "en",
+      "bucket": "relationship_extraction",
+      "average_score": 0.9640304456594778,
+      "count": 300
+    }
+  ]
+}
